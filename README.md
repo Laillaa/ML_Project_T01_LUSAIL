@@ -1,4 +1,4 @@
-# F1 Tyre Strategy Prediction: final model (Team T01_LUSAIL)
+# F1 Tyre Strategy Prediction: final model
 
 This notebook, `F1_Final_submission.ipynb`, produces our final Kaggle submission for the S403011 Machine Learning competition, *Formula 1 Tyre Strategy* (University of Geneva, Fall 2026).
 
