@@ -11,7 +11,6 @@ For every car still running at a random cutoff between 30% and 50% of a race, it
 
 ## Required files
 
-Place these files in the notebook's folder:
 
 | File | Content |
 |---|---|
